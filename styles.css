@@ -153,8 +153,6 @@ footer { padding: 35px 0; color: white; background: #030b20; }
 .footer-brand img { width: 43px; height: 43px; border-radius: 50%; object-fit: cover; }
 .footer-brand div { display: grid; line-height: 1.2; }
 .footer-brand span { color: #aab3c9; }
-.admin-link { color: white; border-bottom: 1px solid var(--red); }
-.admin-link:hover, .admin-link:focus { color: #d8def0; }
 
 .reveal { opacity: 0; transform: translateY(25px); transition: opacity .6s ease, transform .6s ease; }
 .reveal.visible { opacity: 1; transform: none; }
