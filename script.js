@@ -136,17 +136,60 @@ function renderSchool(data) {
   }
 }
 
-async function loadEditableContent() {
-  const results = await Promise.allSettled([
-    loadJson("data/avisos.json"),
-    loadJson("data/noticias.json"),
-    loadJson("data/eventos.json"),
-    loadJson("data/escuela.json")
-  ]);
-  if (results[0].status === "fulfilled") renderNotices(results[0].value);
-  if (results[1].status === "fulfilled") renderNews(results[1].value);
-  if (results[2].status === "fulfilled") renderEvents(results[2].value);
-  if (results[3].status === "fulfilled") renderSchool(results[3].value);
+function renderSchoolCards(section, items, titleField, renderBody) {
+  if (!Array.isArray(items)) return;
+  const cards = items.filter((item) => typeof item?.[titleField] === "string" && item[titleField].trim());
+  if (!cards.length) return;
+  document.getElementById(section + "-lista").innerHTML = cards.map((item) => `
+    <article class="school-card">
+      <h3>${escapeHtml(item[titleField])}</h3>
+      ${renderBody(item)}
+    </article>`).join("");
+}
+
+function renderWorkshops(items) {
+  renderSchoolCards("talleres", items, "titulo", (item) => {
+    const details = [
+      ["Horario", item.horario],
+      ["Dirigido a", item.publico],
+      ["Lugar", item.lugar]
+    ].filter(([, value]) => value);
+    return `
+      <p class="school-body">${escapeHtml(item.descripcion)}</p>
+      ${details.length ? `<dl>${details.map(([label, value]) => `<dt>${label}</dt><dd>${escapeHtml(value)}</dd>`).join("")}</dl>` : ""}`;
+  });
+}
+
+function renderTeachers(items) {
+  renderSchoolCards("docentes", items, "nombre", (item) => `
+    <p><strong>${escapeHtml(item.materia)}</strong></p>
+    ${item.turno ? `<p>Turno: ${escapeHtml(item.turno)}</p>` : ""}
+    ${item.presentacion ? `<p class="school-body">${escapeHtml(item.presentacion)}</p>` : ""}`);
+}
+
+function renderArticles(items) {
+  renderSchoolCards("articulos", items, "titulo", (item) => {
+    const byline = [item.autor, item.fecha].filter(Boolean).join(" · ");
+    return `
+      ${byline ? `<p class="date">${escapeHtml(byline)}</p>` : ""}
+      <p class="school-body">${escapeHtml(item.resumen)}</p>
+      ${item.texto ? `<details><summary>Leer artículo</summary><p class="school-body">${escapeHtml(item.texto)}</p></details>` : ""}`;
+  });
+}
+
+function loadEditableContent() {
+  const sections = {
+    avisos: renderNotices,
+    noticias: renderNews,
+    eventos: renderEvents,
+    escuela: renderSchool,
+    talleres: renderWorkshops,
+    docentes: renderTeachers,
+    articulos: renderArticles
+  };
+  return Promise.allSettled(Object.entries(sections).map(([section, render]) =>
+    loadJson(`data/${section}.json`).then(render)
+  ));
 }
 
 observeReveals();

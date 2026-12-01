@@ -85,6 +85,41 @@ content:
         type: text
         required: true
 
+  - name: talleres
+    label: Talleres
+    type: file
+    path: data/talleres.json
+    list: true
+    fields:
+      - { name: titulo, label: Nombre del taller, type: string, required: true }
+      - { name: descripcion, label: Descripción, type: text, required: true }
+      - { name: horario, label: Horario, type: string }
+      - { name: publico, label: Dirigido a, type: string }
+      - { name: lugar, label: Lugar, type: string }
+
+  - name: docentes
+    label: Docentes
+    type: file
+    path: data/docentes.json
+    list: true
+    fields:
+      - { name: nombre, label: Nombre para publicar, type: string, required: true }
+      - { name: materia, label: Materia o área, type: string, required: true }
+      - { name: turno, label: Turno, type: string }
+      - { name: presentacion, label: Presentación, type: text }
+
+  - name: articulos
+    label: Artículos
+    type: file
+    path: data/articulos.json
+    list: true
+    fields:
+      - { name: titulo, label: Título, type: string, required: true }
+      - { name: autor, label: Autoría, type: string }
+      - { name: fecha, label: Fecha para mostrar, type: string }
+      - { name: resumen, label: Resumen, type: text, required: true }
+      - { name: texto, label: Texto completo, type: text, required: true }
+
   - name: escuela
     label: Datos generales y redes
     type: file

@@ -28,7 +28,7 @@ a { color: inherit; text-decoration: none; }
 .brand span { display: grid; line-height: 1.2; }
 .brand strong { font-family: "League Spartan", sans-serif; font-size: 1.1rem; text-transform: uppercase; letter-spacing: .03em; }
 .brand small { opacity: .74; }
-.nav-links { display: flex; align-items: center; gap: 30px; font-size: .91rem; font-weight: 600; }
+.nav-links { display: flex; align-items: center; gap: clamp(12px, 1.7vw, 26px); font-size: .91rem; font-weight: 600; }
 .nav-links a { position: relative; }
 .nav-links a::after { content: ""; position: absolute; height: 2px; inset: auto 50% -8px; background: var(--red); transition: .2s; }
 .nav-links a:hover::after, .nav-links a:focus::after { inset-inline: 0; }
@@ -68,6 +68,22 @@ h1 span { color: var(--red); }
 .section-heading { display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 50px; margin-bottom: 50px; }
 .section-heading h2, .events-intro h2, .contact-copy h2, .social-wrap h2 { margin: 0; font-size: clamp(2.8rem, 5vw, 4.8rem); letter-spacing: -.04em; text-transform: uppercase; }
 .section-heading > p { max-width: 530px; color: var(--muted); }
+.school-section { scroll-margin-top: 90px; }
+.school-section-alt { background: var(--cream); }
+.school-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 20px; align-items: start; }
+.school-card, .school-empty { border: 1px solid var(--line); background: white; padding: 26px; overflow-wrap: anywhere; }
+.school-card { border-top: 3px solid var(--navy-2); }
+.school-card h3 { margin-bottom: 12px; font-size: 1.65rem; color: var(--navy); }
+.school-card .date { margin-top: 0; color: var(--muted); }
+.school-card p:last-child, .school-empty { margin-bottom: 0; }
+.school-card dl { margin: 0; }
+.school-card dt { font-weight: 700; }
+.school-card dd { margin: 0 0 8px; }
+.school-card dd:last-child { margin-bottom: 0; }
+.school-card summary { cursor: pointer; color: var(--navy-2); font-weight: 700; }
+.school-card details p { margin-top: 12px; }
+.school-body { white-space: pre-wrap; }
+.school-empty { color: var(--muted); }
 .notice-grid { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 20px; }
 .notice-card { min-height: 310px; padding: 32px; border: 1px solid var(--line); transition: transform .25s, box-shadow .25s; }
 .notice-card:hover, .news-card:hover { transform: translateY(-7px); box-shadow: var(--shadow); }
@@ -144,8 +160,8 @@ footer { padding: 35px 0; color: white; background: #030b20; }
 
 @media (max-width: 900px) {
   .menu-button { display: block; position: relative; z-index: 31; }
-  .nav-links { position: fixed; inset: 0; z-index: 30; flex-direction: column; justify-content: center; background: var(--navy); font-size: 1.4rem; transform: translateX(100%); transition: transform .3s; }
-  .nav-links.open { transform: none; }
+  .nav-links { position: fixed; inset: 0; z-index: 30; flex-direction: column; justify-content: safe center; gap: 16px; padding: 72px 20px 24px; overflow-y: auto; background: var(--navy); font-size: 1.25rem; transform: translateX(100%); visibility: hidden; transition: transform .3s; }
+  .nav-links.open { transform: none; visibility: visible; }
   .menu-button[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
   .menu-button[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
   .menu-button[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
