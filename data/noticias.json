@@ -1,23 +1,20 @@
 [
   {
-    "titulo": "Logros académicos",
-    "fecha": "Próximamente",
+    "titulo": "Muestra de Talleres",
+    "fecha": "10 de Diciembre de 2026",
     "categoria": "ACADÉMICO",
-    "descripcion": "Compartiremos reconocimientos y proyectos destacados de nuestras y nuestros estudiantes.",
-    "imagen": ""
+    "descripcion": "¡El talento de nuestros estudiantes merece ser compartido!\n\nLa Escuela Secundaria Mixta No. 56 “Juana de Asbaje” invita a toda nuestra comunidad escolar a participar en la Muestra de Talleres y Jornada Ampliada, que se llevará a cabo el próximo jueves 10 de diciembre de 2026.\n\nEste encuentro será una oportunidad para conocer el talento, la creatividad, las habilidades y los aprendizajes que nuestros estudiantes han desarrollado a través de los diferentes talleres que ofrece nuestra institución.\n\nDisfrutaremos de presentaciones artísticas y musicales, exposiciones, demostraciones y proyectos que reflejan el esfuerzo, la dedicación y el entusiasmo de nuestros estudiantes y docentes.\n\nCon esta muestra reafirmamos nuestro compromiso con una educación integral que promueve el desarrollo de habilidades, la expresión artística, la creatividad y la convivencia escolar.\n\nInvitamos a las madres, padres de familia y tutores a acompañarnos y ser parte de esta experiencia, reconociendo y celebrando los logros de nuestros adolescentes."
   },
   {
     "titulo": "Arte, cultura y deporte",
     "fecha": "Próximamente",
     "categoria": "CULTURA",
-    "descripcion": "Actividades que fortalecen la creatividad, la salud y la convivencia escolar.",
-    "imagen": ""
+    "descripcion": "Actividades que fortalecen la creatividad, la salud y la convivencia escolar."
   },
   {
     "titulo": "Participación escolar",
     "fecha": "Próximamente",
     "categoria": "COMUNIDAD",
-    "descripcion": "Conoce las iniciativas que realizamos en colaboración con nuestra comunidad.",
-    "imagen": ""
+    "descripcion": "Conoce las iniciativas que realizamos en colaboración con nuestra comunidad."
   }
 ]
