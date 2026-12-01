@@ -1,22 +1,15 @@
 [
   {
-    "titulo": "Acto Académico",
-    "dia": "30",
-    "mes": "Junio",
+    "titulo": "Muestra de Talleres",
+    "dia": "10",
+    "mes": "Diciembre",
     "categoria": "Académico",
-    "detalles": "11:00"
+    "detalles": "POR CONFIRMAR"
   },
   {
-    "titulo": "Octava Sesión de Consejo Técnico Escolar",
-    "dia": "01",
-    "mes": "Julio",
-    "categoria": "Docente",
-    "detalles": "Horario por Confirmar"
-  },
-  {
-    "titulo": "Taller de Formación Continua",
-    "dia": "02 y 03",
-    "mes": "Julio",
+    "titulo": "Taller de Formación del Carácter",
+    "dia": "04 y 11",
+    "mes": "Diciembre",
     "categoria": "Capacitación",
     "detalles": "horario por confirmar"
   }
