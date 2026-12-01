@@ -58,11 +58,6 @@ h1 span { color: var(--red); }
 .crest-card img { width: 100%; aspect-ratio: 1 / .93; object-fit: contain; }
 .crest-card p { margin: 18px 0 0; border-top: 1px solid var(--line); padding-top: 15px; font-weight: 700; text-align: center; text-transform: uppercase; letter-spacing: .15em; font-size: .75rem; }
 .crest-ring { position: absolute; width: 170px; height: 170px; border: 28px solid rgba(255,255,255,.05); border-radius: 50%; right: -110px; top: -110px; }
-.floating-note { position: absolute; z-index: 3; display: flex; align-items: center; gap: 10px; padding: 12px 16px; color: var(--navy); background: var(--cream); box-shadow: var(--shadow); }
-.floating-note strong { color: var(--red); font-family: "League Spartan"; font-size: 1.7rem; }
-.floating-note span { font-size: .73rem; font-weight: 700; text-transform: uppercase; }
-.note-one { left: -15px; top: 19%; }
-.note-two { right: -22px; bottom: 16%; }
 .hero-shape { position: absolute; border-radius: 50%; border: 1px solid rgba(255,255,255,.08); }
 .hero-shape-one { width: 600px; height: 600px; right: -220px; top: -240px; }
 .hero-shape-two { width: 330px; height: 330px; left: -160px; bottom: -140px; }
@@ -175,7 +170,6 @@ footer { padding: 35px 0; color: white; background: #030b20; }
   .hero-actions { align-items: stretch; flex-direction: column; }
   .button { text-align: center; }
   .crest-card { width: 78vw; padding: 20px 20px 15px; box-shadow: 15px 15px 0 var(--red); }
-  .floating-note { display: none; }
   .section { padding: 78px 0; }
   .section-heading { grid-template-columns: 1fr; gap: 18px; margin-bottom: 35px; }
   .notice-grid { grid-template-columns: 1fr; }
