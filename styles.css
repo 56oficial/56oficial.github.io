@@ -139,12 +139,13 @@ h1 span { color: var(--red); }
 .contact-item small { margin-bottom: 5px; color: #aeb9d1; text-transform: uppercase; letter-spacing: .1em; }
 .contact-item strong { font-size: .95rem; }
 
-.social-section { padding: 70px 0; background: var(--cream); }
-.social-wrap { display: flex; justify-content: space-between; align-items: center; gap: 50px; }
+.social-section { padding: 70px 0; background: var(--cream); scroll-margin-top: 90px; }
+.social-wrap { display: grid; gap: 28px; }
 .social-wrap h2 { font-size: clamp(2.3rem, 4vw, 3.8rem); }
-.social-links { display: flex; gap: 12px; }
-.social-placeholder { display: grid; min-width: 140px; padding: 15px; border: 1px solid #d4d5d7; font-weight: 700; }
-.social-placeholder small { color: var(--muted); font-size: .65rem; font-weight: 500; text-transform: uppercase; }
+.social-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr)); gap: 12px; }
+.social-placeholder { display: grid; align-content: start; gap: 4px; padding: 16px; border: 1px solid #d4d5d7; background: var(--white); color: var(--navy); font-weight: 700; overflow-wrap: anywhere; }
+.social-placeholder:is(:hover, :focus-visible) { border-color: var(--navy); text-decoration: underline; }
+.social-placeholder small { color: var(--muted); font-size: .82rem; font-weight: 500; }
 footer { padding: 35px 0; color: white; background: #030b20; }
 .footer-grid { display: flex; align-items: center; justify-content: space-between; gap: 30px; color: #aab3c9; font-size: .8rem; }
 .footer-grid p { margin: 0; }
@@ -173,7 +174,6 @@ footer { padding: 35px 0; color: white; background: #030b20; }
   .news-card { display: grid; grid-template-columns: .8fr 1.2fr; }
   .events-layout, .contact-grid { grid-template-columns: 1fr; gap: 50px; }
   .events-intro { position: static; }
-  .social-wrap { align-items: flex-start; flex-direction: column; }
 }
 
 @media (max-width: 620px) {
@@ -196,7 +196,6 @@ footer { padding: 35px 0; color: white; background: #030b20; }
   .contact-cards { grid-template-columns: 1fr; }
   .contact-item:nth-child(odd) { border-right: 0; }
   .contact-item:nth-child(even) { padding-left: 0; }
-  .social-links { width: 100%; flex-direction: column; }
   .footer-grid { align-items: flex-start; flex-direction: column; }
 }
 

@@ -20,8 +20,18 @@
     },
     {
       "nombre": "YouTube",
-      "usuario": "@temaseducativosjuanadeasbaje",
+      "usuario": "Temas Educativos Juana de Asbaje",
       "enlace": "https://www.youtube.com/@temaseducativosjuanadeasbaje"
+    },
+    {
+      "nombre": "Instagram",
+      "usuario": "@manuelmacielsaldierna",
+      "enlace": "https://www.instagram.com/manuelmacielsaldierna"
+    },
+    {
+      "nombre": "TikTok",
+      "usuario": "@manuelmaciel007",
+      "enlace": "https://www.tiktok.com/@manuelmaciel007"
     }
   ]
 }
